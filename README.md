@@ -3,6 +3,8 @@
 Benchmark / stats / performance dashboard for any OpenAI-compatible LLM server (llama.cpp, Ollama, vLLM, LM Studio, hosted APIs).
 Quality suites, speed, and energy per token (GPU watts) for each model, with every prompt, response and timing stored in SQLite.
 
+![LLM Bench dashboard: leaderboard, capability profile, speed vs quality and recent runs](prez.png)
+
 ## 1. Set up the app
 
 Requirements: Node.js 22+ (uses the built-in `node:sqlite`), npm, and Python 3 (the `code` suite runs model-generated Python locally).
@@ -120,3 +122,7 @@ To add a suite: create items `{id, title, messages, grade(res)}` in `server/suit
 In a model's drawer, **Archive** hides it from the list but keeps every run and result (use it when you uninstall a model); the *Archived* filter shows it again with **Restore**. **Remove** deletes the model and all its results.
 
 Note: the code suite executes model-generated Python locally (temp dir, 15 s timeout, stripped env), with no real sandbox.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
