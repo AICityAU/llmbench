@@ -1,0 +1,33 @@
+{
+  "name": "llmbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Full LLM benchmark / stats / performance dashboard for OpenAI-compatible servers (llama.cpp, Ollama, ...)",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c magenta,cyan \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "node --no-warnings --watch server/index.mjs",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "node --no-warnings server/index.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "undici": "^8.14.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/jetbrains-mono": "^5.1.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.1.0",
+    "framer-motion": "^12.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^7.0.0"
+  }
+}
